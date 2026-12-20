@@ -1,7 +1,3 @@
-# VELVET TIDE — Aether Coast
+# VELVET TIDE – Celestial Ultra II
 
-GitHub Pages: ZIP entpacken, Inhalte (index.html, manifest.webmanifest, sw.js, icons, .nojekyll) in main / root hochladen, Commit. Bestehende gleichnamige Dateien ersetzen. Safari: Teilen → Zum Home-Bildschirm.
-
-Steuerung: Joystick / WASD / Pfeiltasten, E oder Interaktionsbutton in Reichweite. Karte setzt ein Ziel, kein Teleport. Zwei-Finger-Zoom. Spielstand lokal auf diesem Browser gespeichert; neues Spiel in Optionen.
-
-Offline-Cache wird nach dem ersten erfolgreichen Online-Aufruf eingerichtet. Kein Server nötig.
+Alle Dateien dieser ZIP direkt in das Hauptverzeichnis des GitHub-Repositories hochladen. Keine Unterordner erforderlich. GitHub Pages: Settings → Pages → Deploy from a branch → main → / (root). Die veröffentlichte Pages-Adresse öffnen, nicht die HTML-Dateivorschau.

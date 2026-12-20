@@ -1,0 +1,290 @@
+[
+  {
+    "path": "environment-moon-panorama.webp",
+    "width": 1536,
+    "height": 768,
+    "sha256": "edfecc5efa5374fb0fb1fa47eb148759b2c805b707943720e41dab1f16d19aac"
+  },
+  {
+    "path": "environment-facade.webp",
+    "width": 622,
+    "height": 622,
+    "sha256": "7dc7cdf2c23812dd6859f1bfaee6f38469b5bcc73bd8f290ebcf2419032d2311"
+  },
+  {
+    "path": "environment-floor.webp",
+    "width": 2048,
+    "height": 2048,
+    "sha256": "dea3fd62ac7f7c6884d15169d3657f7ed3d9c46d2e813243dac2ba022d338e75"
+  },
+  {
+    "path": "environment-lamp.webp",
+    "width": 130,
+    "height": 602,
+    "sha256": "6d00958efee54bea6a621268cfeb9c9c524f63cbb38714b384bf2d71b46687e2"
+  },
+  {
+    "path": "environment-flower.webp",
+    "width": 574,
+    "height": 466,
+    "sha256": "3dc6428bed71e6d918950af054170c6c64dcd792b8e59da67b909aa9b32694a3"
+  },
+  {
+    "path": "environment-water.webp",
+    "width": 2048,
+    "height": 2048,
+    "sha256": "7171b551132e5748c140f337641a362d7d6290ba6a419c9ab895803572f736e1"
+  },
+  {
+    "path": "characters-lyselle-view-01.png",
+    "width": 183,
+    "height": 402,
+    "sha256": "5de61ceb9bdc1aeeaf92572f95ce97289d21b472a1e3d73a1e0f8460ae1e935f"
+  },
+  {
+    "path": "characters-lyselle-view-02.png",
+    "width": 145,
+    "height": 408,
+    "sha256": "d340a106906502632f4a6673afc679f633d95c4a4c5fe3da945ab0f3f14fbae8"
+  },
+  {
+    "path": "characters-lyselle-view-03.png",
+    "width": 144,
+    "height": 406,
+    "sha256": "8df1d033a9963664c06e3235592c73bd6a827fc5acbda5c397c36293c40806be"
+  },
+  {
+    "path": "characters-lyselle-view-04.png",
+    "width": 153,
+    "height": 407,
+    "sha256": "777e8f7deee4d55e201a040de38023b0ad307145d79ef8b9dacbb9d6116d7ade"
+  },
+  {
+    "path": "characters-lyselle-view-05.png",
+    "width": 164,
+    "height": 406,
+    "sha256": "a615f7e4dabbd586e3b318927e6fd2e31290030993fedb9ea66c6fbe2f123825"
+  },
+  {
+    "path": "characters-lyselle-portrait.jpeg",
+    "width": 446,
+    "height": 472,
+    "sha256": "ccda876954be012b03a37e9473d37ea5e02ce21eb3b05c14189556347a3f2c6c"
+  },
+  {
+    "path": "characters-mira-view-01.webp",
+    "width": 160,
+    "height": 337,
+    "sha256": "7fbe64874de8af7156056c6413de83b40fe7b0bceeef6273102306bc79926d5e"
+  },
+  {
+    "path": "characters-mira-view-02.webp",
+    "width": 155,
+    "height": 337,
+    "sha256": "52b0605408228683dd2ce15ed84ec5842f13d4221254d0199354bafe2a42dddc"
+  },
+  {
+    "path": "characters-mira-view-03.webp",
+    "width": 121,
+    "height": 337,
+    "sha256": "d8f46605b8be0e9cd883251016391579e68ada095600958592459c8e744e7739"
+  },
+  {
+    "path": "characters-mira-view-04.webp",
+    "width": 135,
+    "height": 337,
+    "sha256": "69284c320e8aabfbe998ffe2f8940a193d3eeac248f9c4619579032548789e30"
+  },
+  {
+    "path": "characters-mira-view-05.webp",
+    "width": 144,
+    "height": 337,
+    "sha256": "19457c91364a47d54341b0dc941ff1314320623fe62a29d30ccea091e86887a9"
+  },
+  {
+    "path": "characters-mira-view-06.webp",
+    "width": 133,
+    "height": 335,
+    "sha256": "ada928d817eeac6df377bb316f74e6c39c1e9d932af6f6d2934e25faad54c4c4"
+  },
+  {
+    "path": "characters-mira-view-07.webp",
+    "width": 120,
+    "height": 336,
+    "sha256": "af1db7b251cc7cf1c581b4bbc24983a27ef6ac0f6a346fa5a348744c0d87e3bc"
+  },
+  {
+    "path": "characters-mira-view-08.webp",
+    "width": 146,
+    "height": 337,
+    "sha256": "e44808bac0f48492380c7b767d8e92e7b94d6aed3d012b743892a98537e95e1b"
+  },
+  {
+    "path": "characters-ivo-view-01.webp",
+    "width": 197,
+    "height": 483,
+    "sha256": "469bbf0f5eeaad9181a7d2c338ea90ed51a14a2a73809c772a81ec890be15928"
+  },
+  {
+    "path": "characters-ivo-view-02.webp",
+    "width": 188,
+    "height": 482,
+    "sha256": "e776880380ed5643e27e9763b139e83ecbddaae0922dc4dfbd1c049f0f1e0a25"
+  },
+  {
+    "path": "characters-ivo-view-03.webp",
+    "width": 151,
+    "height": 480,
+    "sha256": "681394dda8bd3d39669c08e54984cb5ffc5a2338e9dc19812ef30e85bc7c0c21"
+  },
+  {
+    "path": "characters-ivo-view-04.webp",
+    "width": 172,
+    "height": 479,
+    "sha256": "8d880d75544f0112d24b3bbc30673f69e7c31aa9db3b8c523d7c950448862281"
+  },
+  {
+    "path": "characters-ivo-view-05.webp",
+    "width": 200,
+    "height": 482,
+    "sha256": "335efc2793e287e85c94d1a5fb940a06c3f523be56b0443b88510f579f13be6f"
+  },
+  {
+    "path": "characters-ivo-view-06.webp",
+    "width": 160,
+    "height": 480,
+    "sha256": "bdc70b95f6266874ba3c1d89cbdd28ffc950ae0b8f62f222c6fae4ea820161b3"
+  },
+  {
+    "path": "characters-ivo-view-07.webp",
+    "width": 155,
+    "height": 479,
+    "sha256": "715c7ab3bd5de0e30abbe161a3255e1860b1b20cf29a1e24f410e15c83e142c7"
+  },
+  {
+    "path": "characters-ivo-view-08.webp",
+    "width": 189,
+    "height": 479,
+    "sha256": "6c93e0106380b79c839f61d2922dd03cdfb9e5871aa6e4387f90ffe1899f6a76"
+  },
+  {
+    "path": "characters-selene-view-01.webp",
+    "width": 235,
+    "height": 527,
+    "sha256": "752973b6bd2e756b1270f456984a08669116e8074e52a2cb119288d2548041b3"
+  },
+  {
+    "path": "characters-selene-view-02.webp",
+    "width": 212,
+    "height": 525,
+    "sha256": "be60ab14c9d3731b266d460725718260c51e2fe088016fbc261745aac6219217"
+  },
+  {
+    "path": "characters-selene-view-03.webp",
+    "width": 168,
+    "height": 525,
+    "sha256": "e16ec9aba185d10d67e67013bbd8177dd0d4942e694ba4542321312d5f477749"
+  },
+  {
+    "path": "characters-selene-view-04.webp",
+    "width": 200,
+    "height": 525,
+    "sha256": "bf2b7f099b3e2bc0bff9b2f68cdcca16732cad0ab388bc702b06a53fdd58ea1a"
+  },
+  {
+    "path": "characters-selene-view-05.webp",
+    "width": 220,
+    "height": 525,
+    "sha256": "482bb667da8f5a89edf28c16904d6499decc8613327480bd440de7a010ee6fd9"
+  },
+  {
+    "path": "characters-selene-view-06.webp",
+    "width": 195,
+    "height": 526,
+    "sha256": "8b39ddf21341ceed813ade3822c299f4d7a54234cb527859c22cf0cfe326e05a"
+  },
+  {
+    "path": "characters-selene-view-07.webp",
+    "width": 203,
+    "height": 527,
+    "sha256": "d8f64baa689ccc307e08214b3fad5e505369772b6b349e0eeb643a453813d2a9"
+  },
+  {
+    "path": "characters-selene-view-08.webp",
+    "width": 207,
+    "height": 527,
+    "sha256": "15d4de6a67b683288b9c6bac1979ece1b1d6f7985e6053c464cda66f5f5d6c8d"
+  },
+  {
+    "path": "characters-nox-view-01.webp",
+    "width": 186,
+    "height": 460,
+    "sha256": "fdb5a3d5db9f844494c8c2963acf8bb3be624a74bd3958d7df02f493bd9823c6"
+  },
+  {
+    "path": "characters-nox-view-02.webp",
+    "width": 173,
+    "height": 459,
+    "sha256": "f08b04aaf1169ea10a8bf005b7bfb910d17badc6786b6d3ae3bb6091da4e2682"
+  },
+  {
+    "path": "characters-nox-view-03.webp",
+    "width": 129,
+    "height": 460,
+    "sha256": "0d0ae2c747202b2efa215ab84d14553b2d0fb999f1d8e22ce36767af93cd8f94"
+  },
+  {
+    "path": "characters-nox-view-04.webp",
+    "width": 168,
+    "height": 459,
+    "sha256": "9520862ee9b2abf0b5653912ebf4491ddeb494acecae46c5d172756172df4c82"
+  },
+  {
+    "path": "characters-nox-view-05.webp",
+    "width": 166,
+    "height": 459,
+    "sha256": "db381a6811fa2b41719ff77209d31fdb08664549388e256f3f8f2252b7664642"
+  },
+  {
+    "path": "characters-nox-view-06.webp",
+    "width": 151,
+    "height": 459,
+    "sha256": "c7c795eb621080a5314e234ba3072eaa5287edd1c84fae8107a1a4f97704a35f"
+  },
+  {
+    "path": "characters-nox-view-07.webp",
+    "width": 129,
+    "height": 458,
+    "sha256": "d2df44ef1806368d6842ee8f3e9c9cafdc0c9d17ee541022fb3036005eaef578"
+  },
+  {
+    "path": "characters-nox-view-08.webp",
+    "width": 184,
+    "height": 459,
+    "sha256": "78d1349492bf92a57c9daba13773cb49ace7fed845eb1a11c2f125c360124b7d"
+  },
+  {
+    "path": "characters-mira-portrait.webp",
+    "width": 315,
+    "height": 410,
+    "sha256": "dd9360d540b356e7e4eb090c8c2aec6b5223af533e14bce4e0d5e42c5dd12795"
+  },
+  {
+    "path": "characters-ivo-portrait.webp",
+    "width": 656,
+    "height": 599,
+    "sha256": "7e81c543573e90551c1abb199c222ee316cc7155e466f999014ac7fc7b6dd0e8"
+  },
+  {
+    "path": "characters-selene-portrait.webp",
+    "width": 656,
+    "height": 600,
+    "sha256": "b0397269809ad9d2b033fd701762f72455d1f829331dbe3bb5967f269e0dd949"
+  },
+  {
+    "path": "characters-nox-portrait.webp",
+    "width": 656,
+    "height": 600,
+    "sha256": "87f0625aff661bd870b016a1bca64c4cf4d82d58c569f87a9cdaa4444599b3f7"
+  }
+]
